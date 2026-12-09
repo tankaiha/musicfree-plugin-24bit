@@ -1,0 +1,3 @@
+line1 "quote" \backslash
+line2
+line3
